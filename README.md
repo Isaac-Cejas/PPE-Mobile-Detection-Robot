@@ -25,7 +25,7 @@ Purchase all components listed in the project Bill of Materials (BOM).
 - Clone this repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Isaac-Cejas/PPE-Mobile-Detection-Robot.git
 cd PPE-Safety-Robot
 ```
 
