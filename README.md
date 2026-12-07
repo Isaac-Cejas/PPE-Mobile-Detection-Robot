@@ -8,6 +8,16 @@ An AI-powered robot designed to improve workplace safety through automated Perso
 - **HEF Model:** Compiled PPE detection model for the Hailo AI HAT.
 - **Arduino Code:** Controls robot movement and receives commands from the Raspberry Pi.
 
+
+## Project Files & Downloads
+
+Large project files are hosted on Google Drive due to GitHub file size limitations.
+
+- [Download Complete Project Files (ZIP)](https://drive.google.com/file/d/1nfZ6rbOHmmlxEG7-rDOdxLs1FW1I_lUs/view?usp=drive_link)
+
+The archive includes the parts and Assembly model
+
+
 ## Hardware Requirements
 Purchase all components listed in the project Bill of Materials (BOM).
 
