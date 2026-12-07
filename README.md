@@ -13,7 +13,7 @@ An AI-powered robot designed to improve workplace safety through automated Perso
 
 Large project files are hosted on Google Drive due to GitHub file size limitations.
 
-- [Download Complete Project Files (ZIP)](https://drive.google.com/file/d/1nfZ6rbOHmmlxEG7-rDOdxLs1FW1I_lUs/view?usp=drive_link)
+- [Download Complete Cad Model Assembly Files (ZIP)](https://drive.google.com/file/d/1nfZ6rbOHmmlxEG7-rDOdxLs1FW1I_lUs/view?usp=drive_link)
 
 The archive includes the parts and Assembly model
 
