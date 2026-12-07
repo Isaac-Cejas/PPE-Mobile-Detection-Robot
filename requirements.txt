@@ -1,0 +1,51 @@
+# PPE Patrol Robot Python Requirements
+#
+# Install these packages with:
+#     python3 -m pip install -r requirements.txt
+#
+# Python standard library modules such as os, re, time, argparse, subprocess,
+# shutil, pathlib, and datetime are included with Python and do not need to
+# be installed separately.
+
+# Numerical processing
+numpy
+
+# Camera capture and image processing
+opencv-python
+
+# Serial communication with the Arduino Uno R3
+pyserial
+
+# YOLO object detection and ByteTrack tracking interface
+ultralytics
+
+#
+# IMPORTANT: The following are system or hardware platform dependencies.
+# Do not install them using this requirements.txt file.
+#
+# 1. MP3 audio playback utility:
+#       sudo apt update
+#       sudo apt install mpg123 -y
+#
+# 2. Hailo 8 software:
+#    Install and configure the HailoRT runtime, Hailo drivers, and the
+#    Hailo compatible model environment for the Raspberry Pi 5.
+#    These are platform specific and must match the installed Raspberry Pi OS
+#    and Hailo software versions. They are not ordinary pip requirements.
+#
+# 3. Hardware and files expected by the application:
+#    - Raspberry Pi 5 with the Hailo 8 accelerator configured
+#    - Camera accessible to OpenCV (default camera index: 0)
+#    - Arduino Uno R3 connected over serial (default: /dev/ttyACM0)
+#    - Compiled Hailo model at the configured MODEL_PATH
+#    - Required MP3 audio files in the configured audio directory
+#
+# Notes:
+# - The script uses YOLO from the Ultralytics Python package and loads the
+#   configured Hailo compatible model through the installed inference stack.
+# - The Arduino sketch and motor driver setup are separate from Python
+#   package installation.
+# - Package versions are intentionally not pinned because the exact tested
+#   versions for the complete Raspberry Pi and Hailo software stack have not
+#   been established. Use versions compatible with your installed Hailo
+#   environment.
